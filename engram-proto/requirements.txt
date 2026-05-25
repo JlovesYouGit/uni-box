@@ -1,0 +1,21 @@
+# Engram Proto - Advanced QR Vector Compression System
+# Real Dependencies for Actual Functionality
+
+# Core dependencies for real hardware and OS access
+psutil>=5.9.0  # Real hardware monitoring (CPU, memory, battery, network)
+pyautogui>=0.9.54  # Real input simulation (keystrokes, mouse clicks)
+pyobjc>=10.0  # Real macOS OS hooks and window management
+AppKit>=0.1  # macOS UI automation
+Quartz>=0.7  # macOS window and event handling
+
+# For QR code operations
+qrcode>=7.4.0  # Real QR code generation
+Pillow>=10.0.0  # Real image processing
+
+# For neural network and ML operations
+numpy>=1.24.0  # Real numerical operations
+torch>=2.0.0  # Real neural network implementation
+
+# For network operations
+requests>=2.31.0  # Real HTTP requests
+websockets>=11.0  # Real WebSocket communication
